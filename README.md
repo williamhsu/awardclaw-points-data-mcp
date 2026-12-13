@@ -1,3 +1,5 @@
+<img src="logo.png" width="80" alt="AwardClaw" align="right">
+
 # AwardClaw Points Data MCP Server (free, no key)
 
 A free, public [Model Context Protocol](https://modelcontextprotocol.io) server with US credit card and points data from [AwardClaw](https://www.awardclaw.com): welcome offer history for credit cards, live transfer bonuses, every bank-to-airline/hotel transfer bonus since 2016, and transfer partner charts.
@@ -57,7 +59,11 @@ Settings > Apps & Connectors > Advanced > turn on Developer mode, then Create. M
 }
 ```
 
-### VS Code, Windsurf, Cline and other clients
+### Cline
+
+See [llms-install.md](llms-install.md), or add a remote server with URL  and type Streamable HTTP.
+
+### VS Code, Windsurf and other clients
 
 Any client that supports remote Streamable HTTP servers works with the URL above. For clients that only run local (stdio) servers, use the `mcp-remote` bridge:
 
