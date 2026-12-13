@@ -61,7 +61,7 @@ Settings > Apps & Connectors > Advanced > turn on Developer mode, then Create. M
 
 ### Cline
 
-See [llms-install.md](llms-install.md), or add a remote server with URL  and type Streamable HTTP.
+See [llms-install.md](llms-install.md), or add a remote server with URL `https://www.awardclaw.com/api/mcp/free` and type Streamable HTTP.
 
 ### VS Code, Windsurf and other clients
 
