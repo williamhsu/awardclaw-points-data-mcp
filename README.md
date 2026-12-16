@@ -2,6 +2,8 @@
 
 # AwardClaw Points Data MCP Server (free, no key)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-williamhsu-awardclaw-points-data-mcp-e3fc5f02/badge.svg)](https://www.tensorblock.co/mcp/servers/github-williamhsu-awardclaw-points-data-mcp-e3fc5f02)
+
 A free, public [Model Context Protocol](https://modelcontextprotocol.io) server with US credit card and points data from [AwardClaw](https://www.awardclaw.com): welcome offer history for credit cards, live transfer bonuses, every bank-to-airline/hotel transfer bonus since 2016, and transfer partner charts.
 
 No sign-up, no API key, no OAuth. Point any MCP client at the URL and ask.
